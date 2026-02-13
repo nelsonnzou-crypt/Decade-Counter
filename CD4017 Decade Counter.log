@@ -1,0 +1,13 @@
+# Writing all output to: C:\Users\lenovo\Documents\Proteus 8 Projects\CD4017 Decade Counter.log
+set pad_wire_necking on
+bus diagonal
+fanout 5
+route 50
+clean 2
+route 50 16
+clean 2
+filter 5
+recorner diagonal
+Data sheet wanted:  "C:/Program Files (x86)/Labcenter Electronics/Proteus 8 Professional/DATA/Datasheets/pdfs/digital/cd4017bc.pdf" 
+status_file
+
